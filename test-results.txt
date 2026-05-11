@@ -1,0 +1,43 @@
+PASS — attempt 1 — 2026-05-11T08:57:19.334Z
+
+
+> tip-calculator@1.0.0 test
+> jest
+
+PASS ./app.test.js
+  calculateTip
+    ✓ bill 100 at 18% returns 18 (1 ms)
+    ✓ bill 100 at 10% returns 10
+    ✓ bill 100 at 15% returns 15
+    ✓ bill 100 at 20% returns 20
+    ✓ custom tip percentage is used correctly (1 ms)
+    ✓ bill 0 returns 0
+    ✓ negative bill returns 0
+    ✓ NaN bill returns 0
+    ✓ NaN tip returns 0
+    ✓ negative tip returns 0
+    ✓ decimal bill handled correctly
+  calculateTotal
+    ✓ bill 100 at 18% totals 118 (1 ms)
+    ✓ bill 0 returns 0
+    ✓ NaN bill returns 0
+    ✓ includes tip in total
+    ✓ zero tip means total equals bill
+  calculatePerPerson
+    ✓ splits total correctly among 2 people (1 ms)
+    ✓ splits total correctly among 4 people
+    ✓ 1 person returns full total
+    ✓ 0 people returns full total (guard against divide-by-zero)
+    ✓ NaN numPeople returns full total
+    ✓ changing number of people updates per-person amount (1 ms)
+  acceptance criteria
+    ✓ bill 100, 18% tip: tip=18.00, total=118.00, per-person=118.00 (1 person)
+    ✓ bill 100, 18% tip, 2 people: per-person=59.00
+    ✓ custom tip of 13% is applied correctly
+    ✓ reset state: all values return to 0
+
+Test Suites: 1 passed, 1 total
+Tests:       26 passed, 26 total
+Snapshots:   0 total
+Time:        0.227 s
+Ran all test suites.
